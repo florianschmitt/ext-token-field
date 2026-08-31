@@ -91,7 +91,7 @@ public class ExtTokenFieldWidget extends FlowPanel implements HasEnabled
 		this.tokenActions = sortedList;
 	}
 
-	public void setInputButton(Connector inputButton)
+	public void setAttachedButton(Connector inputButton)
 	{
 		if (inputButton != null)
 		{
@@ -111,7 +111,7 @@ public class ExtTokenFieldWidget extends FlowPanel implements HasEnabled
 		this.tokenDragAndDropEnabled = value;
 	}
 
-	public void setInputField(Connector inputField)
+	public void setAttachedField(Connector inputField)
 	{
 		if (inputField != null)
 		{

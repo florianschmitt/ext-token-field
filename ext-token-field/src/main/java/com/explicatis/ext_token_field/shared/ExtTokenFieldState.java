@@ -31,9 +31,9 @@ public class ExtTokenFieldState extends AbstractFieldState
 {
 
 	@DelegateToWidget
-	public Connector		inputField;
+	public Connector		attachedField;
 	@DelegateToWidget
-	public Connector		inputButton;
+	public Connector		attachedButton;
 	public List<Token>		tokens					= new LinkedList<Token>();
 	@DelegateToWidget
 	public Set<TokenAction>	tokenActions			= new HashSet<TokenAction>();
