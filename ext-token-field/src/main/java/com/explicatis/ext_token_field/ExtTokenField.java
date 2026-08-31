@@ -306,7 +306,7 @@ public class ExtTokenField extends AbstractField<List<Tokenizable>> implements H
 		{
 			removeFieldOrButton();
 			addComponent(field);
-			getState().inputField = field;
+			getState().attachedField = field;
 		}
 	}
 
@@ -316,7 +316,7 @@ public class ExtTokenField extends AbstractField<List<Tokenizable>> implements H
 		{
 			removeFieldOrButton();
 			addComponent(button);
-			getState().inputButton = button;
+			getState().attachedButton = button;
 		}
 	}
 
@@ -335,19 +335,19 @@ public class ExtTokenField extends AbstractField<List<Tokenizable>> implements H
 		if (iterator().hasNext())
 		{
 			removeComponent(iterator().next());
-			getState().inputButton = null;
-			getState().inputField = null;
+			getState().attachedButton = null;
+			getState().attachedField = null;
 		}
 	}
 
 	public ComboBox<?> getInputField()
 	{
-		return (ComboBox<?>) getState().inputField;
+		return (ComboBox<?>) getState().attachedField;
 	}
 
 	public Button getInputButton()
 	{
-		return (Button) getState().inputButton;
+		return (Button) getState().attachedButton;
 	}
 
 	@Override
